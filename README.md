@@ -1,56 +1,35 @@
-# ✈️ TravelEase – AI Travel Planner
+# 🌍 TravelEase – AI-Powered Travel Guide
 
-TravelEase is a web-based travel planning application that helps users plan their trips in a simple and organized way.
+**Plan smarter. Travel farther. Explore better.**
 
-Users can enter their travel destination, dates, number of travellers, and budget to generate a personalized travel itinerary. It also provides options to explore destinations, view maps, and manage saved trips.
-
-🌐 **Live Demo:** [TravelEase](https://itinerary-master-app.lovable.app)
-
----
+TravelEase is an AI-powered travel planning application designed to make trip planning simple, personalized, and convenient. It helps users discover destinations, create personalized itineraries, manage trips, and explore places through interactive maps.
 
 ## ✨ Features
 
-- **AI-Powered Trip Planning** – Generate personalized travel itineraries based on your requirements.
-- **Destination Selection** – Choose where you want to travel.
-- **Date & Duration Planning** – Select your starting and ending travel dates.
-- **Budget Management** – Plan trips according to your estimated budget.
-- **Traveller Details** – Specify the number of people travelling.
-- **My Trips** – View and manage your saved travel plans.
-- **Interactive Map** – Explore destinations and locations related to your trips.
-- **User Authentication** – Sign in to access your personalized travel information.
-- **User Profile** – Manage your account details and travel preferences.
-- **Responsive Design** – Access the application from desktop, tablet, and mobile devices.
-
----
+- 🤖 **AI-Powered Trip Planning** – Generate personalized travel plans based on your preferences.
+- 🗺️ **Interactive Maps** – Explore destinations and discover places with map integration.
+- 📅 **Custom Itineraries** – Organize your travel activities and daily schedules.
+- 🔐 **User Authentication** – Secure user registration and login.
+- ❤️ **Saved Trips** – Save and manage your favorite travel plans.
+- 👤 **User Profiles** – Manage your personal travel information.
+- 📱 **Responsive Design** – Enjoy a smooth experience across desktop and mobile devices.
 
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
 | React 19 | Frontend development |
-| TypeScript | Type safety |
-| Vite | Development and build tool |
+| TypeScript | Type-safe development |
+| Vite | Development and build tooling |
 | Tailwind CSS 4 | Styling |
+| Supabase | Backend and authentication |
 | TanStack Router | Application routing |
 | TanStack Query | Data fetching and state management |
-| Supabase | Backend services |
-| Mapbox GL | Interactive maps |
-| Framer Motion | Animations |
-| Lucide React | Icons |
-
----
+| Mapbox | Interactive maps |
 
 ## 🚀 Getting Started
 
-Follow these steps to run the project on your local machine.
-
-### Prerequisites
-
-Make sure you have installed:
-
-- [Node.js](https://nodejs.org/)
-- npm
-- Git
+Follow these steps to run TravelEase locally.
 
 ### 1. Clone the Repository
 
@@ -67,71 +46,103 @@ cd travel-guide-app
 ### 3. Install Dependencies
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 ```
 
-### 4. Start the Development Server
+### 4. Configure Environment Variables
+
+Create a `.env` file in the root directory and add the environment variables required by your project.
+
+Example:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+VITE_MAPBOX_ACCESS_TOKEN=your_mapbox_token
+```
+
+Use the exact variable names expected by your source code. Never commit private API keys or secret credentials.
+
+### 5. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-### 5. Open in Browser
+Open the local URL displayed in your terminal.
 
-Open the local URL displayed in your terminal (usually):
+## 📁 Project Structure
 
 ```text
-http://localhost:5173
+travel-guide-app/
+│
+├── public/              # Static assets
+├── src/                 # Application source code
+│   ├── components/      # Reusable UI components
+│   ├── routes/          # Application routes
+│   ├── integrations/    # External service integrations
+│   └── ...
+│
+├── package.json         # Project dependencies and scripts
+├── vite.config.ts       # Vite configuration
+├── tsconfig.json        # TypeScript configuration
+└── README.md            # Project documentation
 ```
 
----
-
-## 📜 Available Commands
-
-| Command | Description |
-|---|---|
-| `npm run dev` | Start the development server |
-| `npm run build` | Build the project |
-| `npm run build:dev` | Create a development build |
-| `npm run preview` | Preview the production build |
-| `npm run lint` | Check code quality |
-| `npm run format` | Format project files |
-
----
+*Note: The structure above is illustrative; actual folders may vary.*
 
 ## 🎯 Project Goals
 
-The main goal of TravelEase is to make travel planning easier by bringing important trip details into one place.
+- Make travel planning easier and faster.
+- Provide personalized travel recommendations.
+- Help users organize trips efficiently.
+- Improve destination discovery through interactive maps.
+- Create a user-friendly travel planning experience.
 
-Some of the things this project aims to achieve:
+## 🤝 Contributing
 
-- Make trip planning easier for everyone.
-- Help users organize their travel schedules.
-- Generate travel plans based on individual budgets.
-- Provide an easy way to explore destinations.
-- Keep saved trips organized and accessible.
+Contributions are welcome!
 
----
+1. Fork this repository.
+2. Create a new branch:
+
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+
+3. Make your changes.
+4. Commit your changes:
+
+   ```bash
+   git add .
+   git commit -m "Add: your feature description"
+   ```
+
+5. Push your branch:
+
+   ```bash
+   git push origin feature/your-feature-name
+   ```
+
+6. Open a Pull Request.
 
 ## 🔮 Future Improvements
 
-Some features that could be added in future updates:
-
-- Weather information for selected destinations.
-- Hotel and flight recommendations.
-- Restaurant suggestions.
-- Travel expense tracking.
-- Downloadable PDF itineraries.
-- Multi-language support.
-- Travel reminders and notifications.
+- Travel budget estimation and expense tracking.
+- Weather information for destinations.
+- Hotel and restaurant recommendations.
+- Offline access to saved itineraries.
 - Collaborative trip planning.
+- Advanced AI-based destination recommendations.
+
+## 📄 License
+
+This project is open source. Add a LICENSE file to specify the terms under which others may use and contribute to this project.
 
 ---
 
-## 🤝 Contributions
+**Made with ❤️ for travelers and explorers.**
 
-Suggestions, bug reports, and contributions are welcome!
+⭐ If you like this project, consider giving it a star on GitHub!
 
-If you find a bug or have an idea to improve the project, feel free to open an issue or submit a pull request.
-
-1. Fork the repository.
+**Repository:** https://github.com/ShreyasSwasti/travel-guide-app
